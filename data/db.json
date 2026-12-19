@@ -1,0 +1,29 @@
+{
+  "users": [
+    {
+      "id": "e9777cb57bd040968872c1ab797a59e4",
+      "login": "Avrora",
+      "passwordSalt": "e901e5a879ffc0f08480492595347047",
+      "passwordHash": "cd5bb55b5d34a0e27e57908663977db0d419a319a2dae00a4a24bb1c83d4c877",
+      "firstName": "Avrora",
+      "lastName": "Life",
+      "role": "founder",
+      "createdAt": "2026-12-19T20:37:08.500938+00:00"
+    }
+  ],
+  "sessions": [],
+  "news": [
+    {
+      "id": "85488139b73d4297b2b37804d366c90c",
+      "authorId": "e9777cb57bd040968872c1ab797a59e4",
+      "authorName": "Avrora",
+      "title": "Добро пожаловать в AvroraLife",
+      "text": "Это наше общее пространство: здесь будут новости, подкасты, фотографии из альбома и опросы. Заходите, слушайте, смотрите и делитесь своим мнением — мы всегда рады вам.",
+      "createdAt": "2026-12-19T20:37:08.500976+00:00"
+    }
+  ],
+  "podcasts": [],
+  "photos": [],
+  "polls": [],
+  "responses": []
+}
